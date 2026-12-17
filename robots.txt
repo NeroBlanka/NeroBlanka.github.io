@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neroblanka.github.io/sitemap.xml
